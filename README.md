@@ -1,6 +1,31 @@
-<a href="https://aliyevazim.uz"><img src="images/hero.png" alt="Azim Aliyev. Mobile apps, bots and small Mac apps. Made in Tashkent."></a>
+<a href="https://aliyevazim.uz"><img src="images/hero.png" alt="Azim Aliyev. Mobile apps, Telegram bots and Mac apps. From Tashkent."></a>
 
 I build mobile apps with React Native and Expo, Telegram bots that run in production, and native Mac apps that each do one job.
+
+## Mobile apps and bots
+
+<table>
+<tr>
+<td width="33%"><a href="https://apps.apple.com/us/app/vbrato/id6466803196"><img src="images/vbrato.png" alt="VBrato: A marketplace for musicians"></a></td>
+<td width="33%"><a href="https://apps.apple.com/us/app/workaxle/id1313407282"><img src="images/workaxle.png" alt="WorkAxle: Shifts, time clock and team chat"></a></td>
+<td width="33%"><a href="https://my-barber.uz/"><img src="images/mybarber.png" alt="My Barber: Barber booking for Uzbekistan"></a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://apps.apple.com/us/app/vbrato/id6466803196">App Store</a> · <a href="https://play.google.com/store/apps/details?id=io.vbrato.mobile">Google Play</a></td>
+<td align="center"><a href="https://apps.apple.com/us/app/workaxle/id1313407282">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.workaxle.employee">Google Play</a></td>
+<td align="center"><a href="https://my-barber.uz/">Website</a></td>
+</tr>
+<tr>
+<td width="33%"><a href="https://apps.apple.com/us/app/netevia/id1625351334"><img src="images/netevia.png" alt="Netevia: Banking for business"></a></td>
+<td width="33%"><a href="https://t.me/icalCalorie_bot"><img src="images/icalorie.png" alt="iCalorie: A Telegram bot that counts calories by photo"></a></td>
+<td width="33%"><a href="https://www.projectnexus.app/"><img src="images/nexus.png" alt="Nexus: Crypto and property investing"></a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://apps.apple.com/us/app/netevia/id1625351334">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.neteviacard.card">Google Play</a></td>
+<td align="center"><a href="https://t.me/icalCalorie_bot">Open in Telegram</a></td>
+<td align="center"><a href="https://www.projectnexus.app/">Website</a></td>
+</tr>
+</table>
 
 ## Mac apps
 
@@ -19,9 +44,8 @@ I build mobile apps with React Native and Expo, Telegram bots that run in produc
 
 macOS 14 or later, Apple silicon and Intel. Free to try, one payment, no subscriptions.
 
-## Also
+## Open source
 
-- [**iCalorie**](https://t.me/icalCalorie_bot): a Telegram bot that counts calories from a photo or a name, in English, Russian and Uzbek.
 - [**ChessReview**](https://github.com/thealiyevazim/chessreview): analyses your chess games offline, with Stockfish in the browser.
 - [**Whisper on iPhone**](https://github.com/thealiyevazim/whisper-ios-benchmark): a benchmark of speech recognition that runs on the device.
 
