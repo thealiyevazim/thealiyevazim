@@ -46,18 +46,21 @@ macOS 14 or later, Apple silicon and Intel. Free to try, one payment, no subscri
 
 ## Open source
 
-- [**ChessReview**](https://github.com/thealiyevazim/chessreview): analyses your chess games offline, with Stockfish in the browser.
-- [**Whisper on iPhone**](https://github.com/thealiyevazim/whisper-ios-benchmark): a benchmark of speech recognition that runs on the device.
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/thealiyevazim/chessreview"><img src="images/chess.png" alt="ChessReview: game analysis that works offline, in the browser"></a></td>
+<td width="50%"><a href="https://github.com/thealiyevazim/whisper-ios-benchmark"><img src="images/whisper.png" alt="Whisper on iPhone: speech recognition measured on the device itself"></a></td>
+</tr>
+</table>
 
 ## What I work with
 
-React Native · Expo · TypeScript · Swift · Node.js · Python · PostgreSQL · Docker · Telegram Bot API
+<img src="images/stack.png" alt="React Native, Expo, TypeScript, Swift, Telegram bots, Node.js, Python, PostgreSQL, Docker">
 
 ## Say hello
 
-[Website](https://aliyevazim.uz) · [Telegram](https://t.me/thealiyevazim) · [LinkedIn](https://linkedin.com/in/azimjon-s-537858212/)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thealiyevazim/thealiyevazim/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Contribution graph" src="https://raw.githubusercontent.com/thealiyevazim/thealiyevazim/output/github-contribution-grid-snake.svg">
-</picture>
+<p align="center">
+<a href="https://t.me/thealiyevazim"><img src="images/to-telegram.png" width="32%" alt="Telegram: @thealiyevazim"></a>
+<a href="https://aliyevazim.uz"><img src="images/to-website.png" width="32%" alt="Website: aliyevazim.uz"></a>
+<a href="https://linkedin.com/in/azimjon-s-537858212/"><img src="images/to-linkedin.png" width="32%" alt="LinkedIn: Azim Aliyev"></a>
+</p>
