@@ -1,4 +1,4 @@
-<a href="https://aliyevazim.uz"><img src="images/hero.png" alt="Azim Aliyev. Mobile apps, Telegram bots and Mac apps. From Tashkent."></a>
+<a href="https://aliyevazim.uz"><img src="images/banner.png" alt="Azim Aliyev. Mobile apps, Telegram bots and Mac apps. From Tashkent."></a>
 
 I build mobile apps with React Native and Expo, Telegram bots that run in production, and native Mac apps that each do one job.
 
@@ -8,12 +8,12 @@ I build mobile apps with React Native and Expo, Telegram bots that run in produc
 <tr>
 <td width="33%"><a href="https://apps.apple.com/us/app/vbrato/id6466803196"><img src="images/vbrato.png" alt="VBrato: A marketplace for musicians"></a></td>
 <td width="33%"><a href="https://apps.apple.com/us/app/workaxle/id1313407282"><img src="images/workaxle.png" alt="WorkAxle: Shifts, time clock and team chat"></a></td>
-<td width="33%"><a href="https://my-barber.uz/"><img src="images/mybarber.png" alt="My Barber: Barber booking for Uzbekistan"></a></td>
+<td width="33%"><a href="https://aliyevazim.uz"><img src="images/mybarber.png" alt="My Barber: Barber booking for Uzbekistan"></a></td>
 </tr>
 <tr>
 <td align="center"><a href="https://apps.apple.com/us/app/vbrato/id6466803196">App Store</a> · <a href="https://play.google.com/store/apps/details?id=io.vbrato.mobile">Google Play</a></td>
 <td align="center"><a href="https://apps.apple.com/us/app/workaxle/id1313407282">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.workaxle.employee">Google Play</a></td>
-<td align="center"><a href="https://my-barber.uz/">Website</a></td>
+<td align="center">For clients and barbers</td>
 </tr>
 <tr>
 <td width="33%"><a href="https://apps.apple.com/us/app/netevia/id1625351334"><img src="images/netevia.png" alt="Netevia: Banking for business"></a></td>
