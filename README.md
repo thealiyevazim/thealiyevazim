@@ -1,108 +1,39 @@
-<div align="center">
+<a href="https://aliyevazim.uz"><img src="images/hero.png" alt="Azim Aliyev. Mobile apps, bots and small Mac apps. Made in Tashkent."></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=3B82F6&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=100&lines=Hey+%F0%9F%91%8B+I'm+Azim;Mobile+Developer;" alt="Typing SVG" />
+I build mobile apps with React Native and Expo, Telegram bots that run in production, and native Mac apps that each do one job.
 
-<br/>
+## Mac apps
 
-[![Profile Views](https://komarev.com/ghpvc/?username=thealiyevazim&style=for-the-badge&color=3b82f6)](https://github.com/thealiyevazim)
-[![GitHub followers](https://img.shields.io/github/followers/thealiyevazim?style=for-the-badge&color=3b82f6)](https://github.com/thealiyevazim?tab=followers)
+<table>
+<tr>
+<td width="33%"><a href="https://github.com/thealiyevazim/eyelull"><img src="images/eyelull.png" alt="Eyelull: a minute of eye rest, led by the taps of your trackpad"></a></td>
+<td width="33%"><a href="https://github.com/thealiyevazim/kirilka"><img src="images/kirilka.png" alt="Kirilka: type Russian with Latin letters in any Mac app"></a></td>
+<td width="33%"><a href="https://github.com/thealiyevazim/sheaf"><img src="images/sheaf.png" alt="Sheaf: any PDF under the upload limit"></a></td>
+</tr>
+<tr>
+<td align="center"><b>Eyelull</b><br><a href="https://github.com/thealiyevazim/eyelull/releases/latest/download/Eyelull.dmg">Download</a> · <a href="https://aliyevazim.uz/eyelull/">Website</a></td>
+<td align="center"><b>Kirilka</b><br><a href="https://github.com/thealiyevazim/kirilka/releases/latest/download/Kirilka.dmg">Download</a> · <a href="https://aliyevazim.uz/kirilka/en/">Website</a></td>
+<td align="center"><b>Sheaf</b><br><a href="https://github.com/thealiyevazim/sheaf/releases/latest/download/Sheaf.dmg">Download</a> · <a href="https://aliyevazim.uz/sheaf/">Website</a></td>
+</tr>
+</table>
 
-</div>
+macOS 14 or later, Apple silicon and Intel. Free to try, one payment, no subscriptions.
 
----
+## Also
 
-## 🧑‍💻 About Me
+- [**iCalorie**](https://t.me/icalCalorie_bot): a Telegram bot that counts calories from a photo or a name, in English, Russian and Uzbek.
+- [**ChessReview**](https://github.com/thealiyevazim/chessreview): analyses your chess games offline, with Stockfish in the browser.
+- [**Whisper on iPhone**](https://github.com/thealiyevazim/whisper-ios-benchmark): a benchmark of speech recognition that runs on the device.
 
-```typescript
-const azim = {
-  location: "Tashkent, Uzbekistan 🇺🇿",
-  focus: ["React Native", "Expo", "Telegram Bots", "TypeScript", "Node.js"],
-  passionate: "Turning ideas into real apps and bots people actually use",
-  funFact: "I ship Telegram bots faster than most people finish their coffee ☕",
-};
-```
+## What I work with
 
-- 📱 Building mobile apps with **React Native & Expo** — clean UI, offline-first architecture, native performance
-- 🤖 Designing and shipping **Telegram bots** end-to-end — from idea to payments, AI features, and production deploy
-- 🛠️ Self-hosting on Hetzner, always optimizing for latency & cost
-- 💬 Ask me about React Native, Expo, or Telegram Bots
+React Native · Expo · TypeScript · Swift · Node.js · Python · PostgreSQL · Docker · Telegram Bot API
 
----
+## Say hello
 
-## 🛠️ Tech Stack
-
-<div align="center">
-
-#### Mobile
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-
-#### Languages
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-#### Backend & Bots
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Telegram Bot API](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-
-#### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thealiyevazim&theme=tokyonight" alt="GitHub Stats" />
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thealiyevazim&theme=tokyonight" alt="Top Languages by Repo" />
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=thealiyevazim&theme=tokyonight" alt="Top Languages by Commit" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thealiyevazim&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-trophies.vercel.app/?username=thealiyevazim&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=15" alt="Trophies" />
-</div>
-
----
-
-### 🐍 Contribution Snake
+[Website](https://aliyevazim.uz) · [Telegram](https://t.me/thealiyevazim) · [LinkedIn](https://linkedin.com/in/azimjon-s-537858212/)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thealiyevazim/thealiyevazim/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thealiyevazim/thealiyevazim/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/thealiyevazim/thealiyevazim/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thealiyevazim/thealiyevazim/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution graph" src="https://raw.githubusercontent.com/thealiyevazim/thealiyevazim/output/github-contribution-grid-snake.svg">
 </picture>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/YOUR_TELEGRAM)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thealiyevazim)
-
-</div>
-
----
- 
-> *"There are only two hard things in Computer Science: cache invalidation and naming things."*
-> — Phil Karlton
-
-<div align="center">
-  <i>If you like my work, consider giving a ⭐ to my repos!</i>
-</div>
